@@ -1,10 +1,10 @@
 # Aziz Ahmed
 
-**Software Engineer — ML / AI**  ·  Virginia, USA 🇺🇸 ↔ Bangladesh 🇧🇩  ·  `EST`
+**Software Engineer — AI Security**  ·  Virginia, USA 🇺🇸 ↔ Bangladesh 🇧🇩  ·  `EST`
 
 > Machine learning, healthcare, and the systems that put models into production.
 
-Engineer at **Qubits Limited** and M.S. Data Science & Analytics candidate at **Old Dominion University**. Before that — AI research on cervical-cancer screening, enterprise retrieval-augmented systems, and a stretch in web-security testing.
+Engineer at **X-Luna - Sup**, Lead Developer at **VIAstra** and M.S. Cybersecurity (AI Security) candidate at **Old Dominion University**. Before that — AI research on cervical-cancer screening, enterprise retrieval-augmented systems, and a stretch in web-security testing.
 
 **Currently** — building [VIAstra](https://github.com/nishat09/VIAstra) · Health-AI · Oracle-certified GenAI
 
